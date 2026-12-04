@@ -7,6 +7,21 @@ In diesem Projekt analysiere ich historische Luftqualitätsdaten aus Deutschland
 
 Ziel des Projekts ist es, Luftschadstoffdaten abzurufen, aufzubereiten, zu analysieren und mithilfe eines interaktiven Dashboards zu visualisieren.
 
+## 🌐 Live-Dashboard
+
+**Entdecken Sie mein interaktives Luftqualitäts-Dashboard:**
+
+👉 [Live-Dashboard öffnen](https://luftqualitaetsanalyse-python.onrender.com)
+
+Das Dashboard ermöglicht die interaktive Analyse und Visualisierung von Luftqualitätsdaten.
+
+**Funktionen:**
+
+- Überwachung von Schadstoffmesswerten (z. B. CO und SO₂)
+- Vergleich verschiedener Messstandorte
+- Analyse von Messwerten über unterschiedliche Zeiträume
+- Interaktive Diagramme und Kennzahlen (KPIs)
+
 ## Verwendete Technologien
 
 - Python
@@ -72,20 +87,27 @@ Ziel des Projekts ist es, Luftschadstoffdaten abzurufen, aufzubereiten, zu analy
 2. Eine virtuelle Python-Umgebung erstellen und aktivieren.
 3. Benötigte Bibliotheken installieren:
 
-   pip install -r requirements.txt
+```bash
+pip install -r requirements.txt
+```
 
 4. Für die erneute Datenabfrage über die API einen API-Schlüssel in einer `.env`-Datei hinterlegen.
+
 5. Dashboard starten:
 
-   python dashboard/app.py
+```bash
+python dashboard/app.py
+```
 
 6. Im Browser öffnen:
 
-   http://127.0.0.1:8050
+```text
+http://127.0.0.1:8050
+```
 
 ## Datenquelle
 
-OpenAQ – https://openaq.org/
+[OpenAQ](https://openaq.org/)
 
 Für dieses Projekt werden historische Luftqualitätsmessdaten verwendet.
 
