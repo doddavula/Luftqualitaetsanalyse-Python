@@ -1,0 +1,275 @@
+[
+    {
+        "location_id": 2669,
+        "location_name": "München/Stachus",
+        "sensor_id": 6692,
+        "parameter": "so2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2669,
+        "location_name": "München/Stachus",
+        "sensor_id": 6681,
+        "parameter": "no2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2669,
+        "location_name": "München/Stachus",
+        "sensor_id": 5575,
+        "parameter": "o3",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2669,
+        "location_name": "München/Stachus",
+        "sensor_id": 6686,
+        "parameter": "pm10",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2669,
+        "location_name": "München/Stachus",
+        "sensor_id": 6688,
+        "parameter": "pm25",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2669,
+        "location_name": "München/Stachus",
+        "sensor_id": 7559,
+        "parameter": "co",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2669,
+        "location_name": "München/Stachus",
+        "sensor_id": 4275101,
+        "parameter": "no",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2709,
+        "location_name": "FR22011",
+        "sensor_id": 5647,
+        "parameter": "so2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2709,
+        "location_name": "FR22011",
+        "sensor_id": 5661,
+        "parameter": "no2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2916,
+        "location_name": "Hagen Graf-von-Galen-Ring",
+        "sensor_id": 5079075,
+        "parameter": "no",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2916,
+        "location_name": "Hagen Graf-von-Galen-Ring",
+        "sensor_id": 5078986,
+        "parameter": "no2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2916,
+        "location_name": "Hagen Graf-von-Galen-Ring",
+        "sensor_id": 5078717,
+        "parameter": "pm10",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2916,
+        "location_name": "Hagen Graf-von-Galen-Ring",
+        "sensor_id": 5078830,
+        "parameter": "pm25",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2917,
+        "location_name": "Nürnberg/Muggenhof",
+        "sensor_id": 6192,
+        "parameter": "pm25",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2917,
+        "location_name": "Nürnberg/Muggenhof",
+        "sensor_id": 6193,
+        "parameter": "o3",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2917,
+        "location_name": "Nürnberg/Muggenhof",
+        "sensor_id": 6194,
+        "parameter": "no2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2932,
+        "location_name": "Chemnitz Hans-Link-Stra�e",
+        "sensor_id": 6227,
+        "parameter": "no2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2932,
+        "location_name": "Chemnitz Hans-Link-Stra�e",
+        "sensor_id": 6229,
+        "parameter": "o3",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2933,
+        "location_name": "Fulda-Mitte",
+        "sensor_id": 6228,
+        "parameter": "o3",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2933,
+        "location_name": "Fulda-Mitte",
+        "sensor_id": 6243,
+        "parameter": "no2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2933,
+        "location_name": "Fulda-Mitte",
+        "sensor_id": 6241,
+        "parameter": "pm10",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2935,
+        "location_name": "Spremberg",
+        "sensor_id": 6231,
+        "parameter": "so2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2935,
+        "location_name": "Spremberg",
+        "sensor_id": 11768,
+        "parameter": "o3",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2935,
+        "location_name": "Spremberg",
+        "sensor_id": 11770,
+        "parameter": "pm25",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2935,
+        "location_name": "Spremberg",
+        "sensor_id": 11769,
+        "parameter": "pm10",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2935,
+        "location_name": "Spremberg",
+        "sensor_id": 11767,
+        "parameter": "no2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2935,
+        "location_name": "Spremberg",
+        "sensor_id": 4274509,
+        "parameter": "no",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2936,
+        "location_name": "Stuttgart-Bad Cannstatt",
+        "sensor_id": 11328,
+        "parameter": "no2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2936,
+        "location_name": "Stuttgart-Bad Cannstatt",
+        "sensor_id": 11393,
+        "parameter": "o3",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2936,
+        "location_name": "Stuttgart-Bad Cannstatt",
+        "sensor_id": 6232,
+        "parameter": "so2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2936,
+        "location_name": "Stuttgart-Bad Cannstatt",
+        "sensor_id": 11060,
+        "parameter": "pm10",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2936,
+        "location_name": "Stuttgart-Bad Cannstatt",
+        "sensor_id": 1300251,
+        "parameter": "pm25",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2936,
+        "location_name": "Stuttgart-Bad Cannstatt",
+        "sensor_id": 4275068,
+        "parameter": "no",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2937,
+        "location_name": "Hamburg Tatenberg",
+        "sensor_id": 6233,
+        "parameter": "o3",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2938,
+        "location_name": "DEBB099",
+        "sensor_id": 6234,
+        "parameter": "so2",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2938,
+        "location_name": "DEBB099",
+        "sensor_id": 12113,
+        "parameter": "pm25",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2938,
+        "location_name": "DEBB099",
+        "sensor_id": 12110,
+        "parameter": "co",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2938,
+        "location_name": "DEBB099",
+        "sensor_id": 12112,
+        "parameter": "pm10",
+        "units": "µg/m³"
+    },
+    {
+        "location_id": 2938,
+        "location_name": "DEBB099",
+        "sensor_id": 12111,
+        "parameter": "no2",
+        "units": "µg/m³"
+    }
+]
