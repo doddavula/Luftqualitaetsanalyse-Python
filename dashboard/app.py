@@ -60,7 +60,7 @@ default_month = available_months[0]
 # --------------------------------------------------
 
 app = Dash(__name__)
-
+server = app.server
 app.title = "Air Quality Analysis Dashboard"
 
 
