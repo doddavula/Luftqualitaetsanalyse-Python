@@ -113,14 +113,14 @@
     },
     {
         "location_id": 2932,
-        "location_name": "Chemnitz Hans-Link-Stra�e",
+        "location_name": "Chemnitz Hans-Link-Straße",
         "sensor_id": 6227,
         "parameter": "no2",
         "units": "µg/m³"
     },
     {
         "location_id": 2932,
-        "location_name": "Chemnitz Hans-Link-Stra�e",
+        "location_name": "Chemnitz Hans-Link-Straße",
         "sensor_id": 6229,
         "parameter": "o3",
         "units": "µg/m³"
